@@ -1,0 +1,51 @@
+# 下載的影片檔案
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+*.flv
+
+# 下載的音訊檔案
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.opus
+
+# 字幕檔案
+*.srt
+*.vtt
+*.ass
+*.ssa
+*.sub
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# 編輯器/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 臨時檔案
+*.tmp
+*.temp
+*.log
+
+# Claude Code
+.claude/
