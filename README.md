@@ -29,11 +29,26 @@
 
 **快速使用**:
 ```
-分析 [URL]          → 下載字幕並整理重點
 字幕 [URL]          → 僅下載字幕檔案
 ```
 
 📖 詳細文檔: [subtitle_analysis/subtitle_analysis.md](subtitle_analysis/subtitle_analysis.md)
+
+---
+
+### 📊 字幕摘要助手
+- **AI 摘要**: 使用 Gemini 智能分析
+- **重點提取**: 自動整理核心要點
+- **深度解析**: 提供細部說明與時間軸
+- **雙模式**: 快速摘要 / 深度分析
+
+**快速使用**:
+```
+摘要 [URL]          → 快速摘要（5-10個重點）
+分析 [URL]          → 深度分析報告
+```
+
+📖 詳細文檔: [subtitle_summary/subtitle_summary.md](subtitle_summary/subtitle_summary.md)
 
 ---
 
@@ -45,6 +60,11 @@ ai-agent-folder/
 │   └── yt_download.md       # 下載功能文檔
 ├── subtitle_analysis/        # 字幕分析模組
 │   └── subtitle_analysis.md # 分析功能文檔
+├── subtitle_summary/         # 字幕摘要模組
+│   ├── subtitle_summary.md  # 摘要功能文檔
+│   └── prompts/             # Gemini 提示詞
+│       ├── summary_prompt.txt
+│       └── detailed_prompt.txt
 ├── CLAUDE.md                # 專案指令文檔
 └── README.md                # 本文件
 ```
@@ -59,7 +79,7 @@ ai-agent-folder/
 
 - Python 3.x
 - yt-dlp (YouTube 下載)
-- OpenAI API (字幕分析)
+- Gemini CLI (字幕摘要)
 
 ## 貢獻
 
